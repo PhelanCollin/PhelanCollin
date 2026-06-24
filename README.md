@@ -10,4 +10,4 @@ Tools I use
 React, JavaScript, Supabase, Firebase, VS Code, GitHub, Linux CLI, Proxmox, Tailscale, Cloudflare Tunnels
 
 Reach me
-📍 Jackson, Michigan
+📍Jackson, Michigan
